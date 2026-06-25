@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body{
+    background-color: #272727;
+    color: white;
+}
+.bg{
+    background-image: url(./assets/Home/slider1.png);
+}
+.bg1{
+    background-image: url(./assets//Home//Rectangle\ 868.png);
+}
+.bg2{
+    background-image: url(./assets//Home//1920x1080.png);
+}
